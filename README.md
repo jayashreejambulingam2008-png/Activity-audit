@@ -43,7 +43,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 **Screenshot:** S3 Bucket Overview
 
-<img width="619" height="285" alt="image" src="https://github.com/user-attachments/assets/9b2a201e-6fde-4e6e-8e64-61a8e7d67dfc" />
+<img width="619" height="260" alt="image" src="https://github.com/user-attachments/assets/4352769d-1780-4e5f-809a-49204c9e8670" />
 
 
 ## Step 3: Check Block Public Access
